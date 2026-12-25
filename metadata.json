@@ -1,0 +1,8 @@
+{
+  "name": "StickReel",
+  "description": "AI Stickman 2-minute video generator with smooth animations, custom prompts, narration, and MP4 export. 10 free videos daily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
